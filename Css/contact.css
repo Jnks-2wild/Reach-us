@@ -1,0 +1,77 @@
+body{
+    background-color: blueviolet;
+
+}
+
+#PUPU{
+    display: flex;
+    margin-top: 150px;
+    margin-bottom: 500px;
+    margin-left: 100px;
+    font-size: 15px;
+}
+
+#sh{
+    background-color: rgb(82, 202, 235);
+    padding: 20px;
+    color: azure;
+   width: 300px; 
+
+
+}
+
+#Mafi{
+    background-color: azure;
+
+    padding: 20px;
+    width: 300px;
+    height: 400px;
+}
+
+
+
+
+
+form{
+    margin-left: 225px;
+    
+
+
+
+}
+
+
+legend{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-align: center;
+}
+input{
+
+    width: 100%;
+
+
+}
+
+textarea{
+width: 100%;
+height: 100px;
+padding: auto;
+
+}
+
+button{ 
+    text-align: center; 
+    border-radius: 20px;
+    margin-left: 100px;
+    background-color:  aqua;
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+
+}
+
+
+
